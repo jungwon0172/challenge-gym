@@ -31,5 +31,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/challenges/yoonjeonga-waeyossam-challenge.html",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
