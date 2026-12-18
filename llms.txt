@@ -4,7 +4,7 @@
 
 > 틱톡·유튜브 쇼츠·인스타 릴스에서 유행했거나 유행 중인 유명 챌린지를 모아 유래, 대표 영상, 따라 하는 방법과 함께 소개합니다.
 
-- 언어: 한국어 · 최종 업데이트: 2026-11-02 · 수록 챌린지: 35개 (걸그룹 13, 보이그룹 13, 혼성그룹 1)
+- 언어: 한국어 · 최종 업데이트: 2026-12-18 · 수록 챌린지: 46개 (걸그룹 15, 보이그룹 14, 혼성그룹 1, 솔로 1, 바이럴·밈 5, 역대 유명 10)
 - 근거: 뉴스 보도와 소속사·아티스트 공식 채널. 각 페이지 하단에 출처를 표기합니다.
 - 난이도(초급/중급/고급)는 동작 반경·대형 변화·박자 속도 기준의 참고용 체감 평가입니다.
 
@@ -12,22 +12,28 @@
 - [메인 · 챌린지 목록](https://challenge-gym.vercel.app/): 전체 챌린지, 급상승 챌린지, 표, 자주 묻는 질문
 - [사이트 소개](https://challenge-gym.vercel.app/about.html): 운영 원칙과 정보 기준
 - [문의](https://challenge-gym.vercel.app/contact.html): yjw2172@naver.com
+- [이달의 챌린지](https://challenge-gym.vercel.app/rankings/2026-12.html): 보도 지표 기반 2026년 12월 편집 순위
+- [2026 올해의 챌린지 결산](https://challenge-gym.vercel.app/rankings/2026.html): 유튜브 2026 한국 연말 결산 기반 연간 순위
 - [전체 상세 텍스트](https://challenge-gym.vercel.app/llms-full.txt): 모든 챌린지의 요약·포인트·링크
 
-## 지금 유행 중인 챌린지 (2026-11-02 기준)
+## 지금 유행 중인 챌린지 (2026-12-18 기준)
+- [TWS (투어스) '내 이름을 불러줘' 챌린지](https://challenge-gym.vercel.app/challenges/tws-call-my-name.html): 뮤직비디오가 공개 약 3일 만에 유튜브 조회수 1,000만 회를 넘었고, 11월 3일 기준 한국 유튜브 일간 인기 뮤직비디오 7위에 올랐습니다(11월 10일 보도).
 - [IVE (아이브) 'Looks Can Kill' 챌린지](https://challenge-gym.vercel.app/challenges/ive-looks-can-kill.html): 공식 SNS에 공개된 챌린지 영상의 합산 누적 조회수가 1억 회를 돌파했습니다(10월 28일 보도). 배우 이상이, 가수 이영지, 플레이브 예준 등이 저격 댄스 챌린지에 참여했습니다.
 - [ILLIT (아일릿) '체포하겠어 (You're Under Arrest)' 챌린지](https://challenge-gym.vercel.app/challenges/illit-youre-under-arrest.html): 유튜브 '일간 쇼츠 인기곡' 한국 1위(10월 27일), 인스타그램 '릴스 인기 상승 오디오' 2위(11월 1일 기준)에 올랐고, 틱톡에서는 공개 6일 만에 관련 영상이 26만 건을 넘었습니다.
 
 ## 챌린지 목록 (최신순)
+- [TWS (투어스) '내 이름을 불러줘' 챌린지](https://challenge-gym.vercel.app/challenges/tws-call-my-name.html): 뒤돌아 있다가 제목 구절이 나오는 순간 고개를 돌려 표정과 포즈를 보여주는 '얼굴 자랑 챌린지'. 뮤직비디오는 공개 약 3일 만에 유튜브 조회수 1,000만 회를 넘겼습니다. (발매일 2026-11-02, 난이도 중급, 구분 보이그룹)
 - [IVE (아이브) 'Looks Can Kill' 챌린지](https://challenge-gym.vercel.app/challenges/ive-looks-can-kill.html): 손으로 총 모양을 만드는 '저격 댄스'가 포인트인 챌린지. 공식 SNS에 공개된 챌린지 영상 합산 조회수가 1억 회를 넘겼고, 안유진의 '퀵실버'급 빠른 동작 전환이 화제가 됐습니다. (발매일 2026-10-26, 난이도 중급, 구분 걸그룹)
 - [ILLIT (아일릿) '체포하겠어 (You're Under Arrest)' 챌린지](https://challenge-gym.vercel.app/challenges/illit-youre-under-arrest.html): 손으로 총 모양을 만드는 포인트 안무와 호루라기 사운드가 결합된 챌린지. 아이유·크러쉬·엔하이픈 정원과 선우가 참여했고, 가사를 '수능 만점 받겠어'처럼 바꿔 부르는 개사 챌린지도 유행 중입니다. (발매일 2026-10-26, 난이도 초급, 구분 걸그룹)
 - [LE SSERAFIM (르세라핌) 'Made My Night' 챌린지](https://challenge-gym.vercel.app/challenges/lesserafim-made-my-night.html): 오락실 DDR(댄스 댄스 레볼루션) 게임 화면을 연상시키는 연출과 함께 공개된 댄스 챌린지로, 힘찬 발차기 동작이 특징입니다. (발매일 2026-09-11, 난이도 중급, 구분 걸그룹)
 - [Stray Kids (스트레이 키즈) 'THIS & THAT' 챌린지](https://challenge-gym.vercel.app/challenges/straykids-this-and-that.html): 8인조 그룹 전원이 함께 맞추는 유닛 대형 포인트 안무. 발매 직후부터 멤버들이 RIIZE 쇼타로·원빈, ITZY 류진, NEXZ 유키, KiiiKiii 지유 등 타 그룹 멤버들과 함께 찍은 챌린지 영상을 공식 채널에 릴레이로 올리며 확산 중. (발매일 2026-08-07, 난이도 중급, 구분 보이그룹)
+- [RESCENE (리센느) 'Pretty Girl' 챌린지](https://challenge-gym.vercel.app/challenges/rescene-pretty-girl.html): 짧고 쉬운 포인트 안무로 숏폼에서 퍼진 리센느의 리메이크 싱글. 멜론 HOT100 1위와 데뷔 첫 음악방송 1위를 기록했고, 유튜브 2026 한국 '쇼츠 최고 인기곡'에 이름을 올렸습니다. (발매일 2026-07-08, 난이도 초급, 구분 걸그룹)
 - [V8 (세븐틴 디에잇·버논) 'singasong' 챌린지](https://challenge-gym.vercel.app/challenges/v8-singasong.html): 세븐틴 유닛 V8(디에잇·버논)의 데뷔곡으로, 셔플 스텝을 활용한 댄스 챌린지 선공개 영상이 인스타그램에서만 1억 2천만 뷰를 넘겼습니다. (발매일 2026-06-29, 난이도 중급, 구분 보이그룹)
 - [ATEEZ (에이티즈) 'BAD' 챌린지](https://challenge-gym.vercel.app/challenges/ateez-bad.html): 정규 앨범 'GOLDEN HOUR: Part.5' 타이틀곡으로, 발매 직후부터 유튜브·인스타그램·틱톡에서 댄스 챌린지 영상이 이어지고 있습니다. (발매일 2026-06-29, 난이도 고급, 구분 보이그룹)
 - [STAYC (스테이씨) '2 L0VE' 챌린지](https://challenge-gym.vercel.app/challenges/stayc-2love.html): STAYC 여섯 번째 싱글 앨범의 타이틀곡으로, 청량한 무드에 맞춘 밝고 경쾌한 안무가 특징입니다. (발매일 2026-06-16, 난이도 중급, 구분 걸그룹)
 - [BOYNEXTDOOR (보이넥스트도어) 'VIRAL' 챌린지](https://challenge-gym.vercel.app/challenges/boynextdoor-viral.html): 정교하게 맞춘 칼군무와 유기적인 페어 안무, 댄스 브레이크가 특징인 챌린지. 대형 변화가 잦아 혼자보다는 여럿이 함께 맞춰보기 좋습니다. (발매일 2026-06-08, 난이도 고급, 구분 보이그룹)
 - [TREASURE (트레저) 'IF I' 챌린지](https://challenge-gym.vercel.app/challenges/treasure-if-i.html): 뮤직비디오 공개 12일 만에 1억 뷰를 돌파하며 전 세계 댄서와 팬들이 참여한 글로벌 챌린지 신드롬을 일으켰습니다. (발매일 2026-06-01, 난이도 고급, 구분 보이그룹)
+- [aespa (에스파) 'LEMONADE' 챌린지](https://challenge-gym.vercel.app/challenges/aespa-lemonade.html): 반복되는 가사 구간에서 레몬을 짜는 듯한 손동작이 포인트인 에스파 정규 2집 타이틀곡. 유튜브가 발표한 2026년 한국 '최고 인기곡' 목록에 이름을 올렸습니다. (발매일 2026-05-29, 난이도 초급, 구분 걸그룹)
 - [NMIXX (엔믹스) 'Crescendo' 챌린지](https://challenge-gym.vercel.app/challenges/nmixx-crescendo.html): 관계 초반의 설렘을 음악의 '크레센도'에 비유한 얼터너티브 팝 트랙으로, 오케스트라 사운드 위에서 감정을 표현하는 절제된 포인트 안무가 특징입니다. (발매일 2026-05-11, 난이도 중급, 구분 걸그룹)
 - [aespa (에스파) 'WDA (Whole Different Animal)' 챌린지](https://challenge-gym.vercel.app/challenges/aespa-wda.html): G-DRAGON이 피처링한 힙합 베이스 트랙으로, 손을 갈퀴처럼 세우는 '클로' 동작과 점프가 섞인 파워풀한 안무가 특징. 빠른 박자에 맞춘 포메이션 변화까지 있어 난이도가 있는 편입니다. (발매일 2026-05-11, 난이도 고급, 구분 걸그룹)
 - [BABYMONSTER (베이비몬스터) '춤 (CHOOM)' 챌린지](https://challenge-gym.vercel.app/challenges/babymonster-choom.html): YG 양현석이 직접 안무를 짠 타이틀곡으로, 발매 이틀 반나절 만에 관련 콘텐츠가 10만 개를 돌파할 만큼 폭발적인 챌린지 열풍을 일으켰습니다. (발매일 2026-05-04, 난이도 고급, 구분 걸그룹)
@@ -38,6 +44,7 @@
 - [PLAVE (플레이브) 'Born Savage' 챌린지](https://challenge-gym.vercel.app/challenges/plave-born-savage.html): 버추얼 보이그룹 PLAVE의 신곡 챌린지로, RIIZE 소희 등 타 그룹 아티스트들도 참여한 콜라보 챌린지로 확산됐습니다. (발매일 2026-04-13, 난이도 중급, 구분 보이그룹)
 - [NCT WISH (엔시티 위시) 'Sticky' 챌린지](https://challenge-gym.vercel.app/challenges/nctwish-sticky.html): 패스트푸드점을 배경으로 한 뮤직비디오와 함께 공개된 힙합 기반 댄스곡. '망고 스티키라이스'에 빗댄 끈끈한 관계를 표현한 경쾌한 안무가 특징입니다. (발매일 2026-04-13, 난이도 중급, 구분 보이그룹)
 - [P1Harmony (피원하모니) 'UNIQUE' 챌린지](https://challenge-gym.vercel.app/challenges/p1harmony-unique.html): P1Harmony 특유의 개성을 드러내는 타이틀곡으로, 전 세계 댄스 커버 크루들의 원테이크 챌린지 영상이 꾸준히 올라오고 있습니다. (발매일 2026-03-12, 난이도 고급, 구분 보이그룹)
+- [YENA (최예나) '캐치 캐치' 챌린지](https://challenge-gym.vercel.app/challenges/yena-catch-catch.html): 후렴에서 제목을 표현하는 포인트 안무를 반복하는 중독성 있는 챌린지. 이준의 야구장 챌린지가 '야구장 밈'으로 번졌고, 유튜브가 발표한 2026년 한국 '최고 인기곡'과 '쇼츠 최고 인기곡'에 모두 이름을 올렸습니다. (발매일 2026년 3월, 난이도 중급, 구분 솔로)
 - [나무 챌린지 (카더가든 '나무')](https://challenge-gym.vercel.app/challenges/namu-tree-challenge.html): 2019년 발매된 카더가든의 잔잔한 곡 '나무'에 맞춰 무표정으로 팔다리를 정신없이 흔드는 챌린지. 2026년 2월 말부터 유튜브 쇼츠와 틱톡에서 본격적으로 퍼졌습니다. (확산 시작 2026년 2월 말, 난이도 초급, 구분 바이럴·밈)
 - [간바레 챌린지 (頑張りたい人へ)](https://challenge-gym.vercel.app/challenges/ganbare-challenge.html): 일본 음악 크리에이터 오다마요네즈의 '頑張りたい人へ'에 맞춰 한 사람이 3분할 화면에 번갈아 등장하며 포즈를 취하는 응원 챌린지. CSR 유나의 영상이 공개 한 달 만에 인스타그램 600만·틱톡 300만 조회수를 넘으며 2026년 상반기 가장 성공한 챌린지 영상이 됐습니다. (확산 시작 2026년 2월 말, 난이도 초급, 구분 바이럴·밈)
 - [Hearts2Hearts (하츠투하츠) 'RUDE!' 챌린지](https://challenge-gym.vercel.app/challenges/hearts2hearts-rude.html): 규칙에 얽매이지 않는 반항을 그린 하우스 기반 댄스곡. 중국 숏폼 플랫폼 도우인의 챌린지 해시태그 영상이 3천만 뷰를 넘기며 글로벌 인기를 입증했습니다. (발매일 2026-02-20, 난이도 중급, 구분 걸그룹)
@@ -53,7 +60,14 @@
 - [APT. 챌린지 (ROSÉ & Bruno Mars)](https://challenge-gym.vercel.app/challenges/apt-challenge.html): ROSÉ와 Bruno Mars의 'APT.' 후렴 안무를 친구와 함께 따라 하는 챌린지. 유튜브가 공식 쇼츠 댄스 챌린지를 열었고, 뮤직비디오는 공개 105일 만에 유튜브 10억 뷰를 돌파했습니다. (곡 공개·챌린지 시작 2024년 10월, 구분 역대 유명)
 - [첫눈 챌린지 (EXO '첫 눈')](https://challenge-gym.vercel.app/challenges/exo-first-snow-challenge.html): 2013년 발매된 EXO의 겨울 노래 '첫 눈'의 빠른 후렴구에 간단한 동작을 붙인 챌린지. 2023년 12월 숏폼에서 유행하며 발매 10년 만에 멜론 일간 차트 1위에 올랐고, 아이브·NCT 드림·라이즈 등이 참여했습니다. (챌린지 유행 2023년 12월, 난이도 초급, 구분 바이럴·밈)
 - [아무노래 챌린지 (지코 '아무노래')](https://challenge-gym.vercel.app/challenges/zico-any-song-challenge.html): 지코의 '아무노래' 하이라이트 구간에 맞춰 각자 개성대로 춤을 추는 챌린지. 틱톡 #anysongchallenge가 한국·싱가포르·태국·인도네시아 등 8개국에서 동시에 열렸고, 화사·청하·이효리 등이 참여했습니다. (곡 발매·챌린지 시작 2020-01-13, 난이도 초급, 구분 역대 유명)
+- [BLACKPINK (블랙핑크) '뚜두뚜두 (DDU-DU DDU-DU)' 챌린지](https://challenge-gym.vercel.app/challenges/blackpink-ddu-du-ddu-du.html): '뚜두뚜두' 가사에 맞춰 손으로 총을 쏘는 듯한 포인트 안무가 상징이 된 블랙핑크의 대표곡. 데뷔 이후 꾸준히 커버되는 걸크러시 안무의 기준 같은 곡입니다. (발매일 2018-06-15, 난이도 중급, 구분 역대 유명)
+- [Brave Girls (브레이브걸스) '롤린 (Rollin')' 챌린지](https://challenge-gym.vercel.app/challenges/bravegirls-rollin.html): 팔을 양옆으로 뻗고 골반을 흔드는 안무로 군 생활관에서 '인수인계 곡'이 된 노래. 2021년 유튜브 댓글 모음 영상을 계기로 4년 만에 음원 차트 1위까지 역주행했습니다. (발매일 2017년 3월 (2021년 역주행), 난이도 초급, 구분 역대 유명)
+- [TWICE (트와이스) 'TT' 챌린지](https://challenge-gym.vercel.app/challenges/twice-tt.html): 우는 표정을 손으로 표현한 'TT 포즈'로 한국과 일본에서 따라 하기 열풍을 일으킨 트와이스의 대표곡. 뮤직비디오는 공개 약 40시간 만에 1,000만 뷰를 넘겨 당시 K팝 최단 기록을 세웠습니다. (발매일 2016-10-24, 난이도 초급, 구분 역대 유명)
 - [아이스 버킷 챌린지 (ALS Ice Bucket Challenge)](https://challenge-gym.vercel.app/challenges/als-ice-bucket-challenge.html): 얼음물을 머리 위로 붓는 영상을 올리고 다음 참가자를 지목하거나 ALS(루게릭병) 기부를 하는 모금 챌린지. 2014년 여름 전 세계로 번져 1,700만 명 이상이 영상을 올렸고, ALS 협회는 약 1억 1,500만 달러를 모금했습니다. (유행 시기 2014년 여름, 구분 역대 유명)
+- [PSY (싸이) '강남스타일 (GANGNAM STYLE)' 챌린지](https://challenge-gym.vercel.app/challenges/psy-gangnam-style.html): 말을 타는 듯한 '말춤'으로 전 세계 패러디 열풍을 일으킨 곡. 뮤직비디오는 유튜브 최초로 10억 뷰를 넘었고, 2026년 7월 K팝 뮤직비디오 최초로 60억 뷰를 돌파했습니다. (발매일 2012-07-15, 난이도 초급, 구분 역대 유명)
+- [T-ARA (티아라) '롤리폴리 (Roly-Poly)' 챌린지](https://challenge-gym.vercel.app/challenges/tara-roly-poly.html): 복고 디스코 춤으로 K팝 디스코 유행을 이끈 티아라의 대표곡. 2011년 한국에서 가장 많이 팔린 디지털 음원으로 집계됐습니다. (발매일 2011-06-29, 난이도 초급, 구분 역대 유명)
+- [소녀시대 (Girls' Generation) 'Gee' 챌린지](https://challenge-gym.vercel.app/challenges/snsd-gee.html): 'Gee Gee Gee Gee' 후렴과 함께 2009년을 휩쓴 소녀시대의 대표곡. KBS '뮤직뱅크' 9주 연속 1위를 기록했고, 2023년 롤링스톤 'K팝 역사상 가장 위대한 100곡' 1위에 올랐습니다. (발매일 2009년 1월, 난이도 중급, 구분 역대 유명)
+- [Wonder Girls (원더걸스) 'Tell Me' 챌린지](https://challenge-gym.vercel.app/challenges/wondergirls-tell-me.html): 디스코풍의 경쾌한 손동작으로 2007년 전국적인 '텔미 신드롬'을 일으킨 원더걸스의 대표곡. 예능·콘서트·군인·교통경찰 버전까지 쏟아진, 숏폼 이전 시대의 원조 국민 챌린지입니다. (발매일 2007-09-13, 난이도 초급, 구분 역대 유명)
 
 ## 자주 묻는 질문
 ### 요즘 한국 인스타그램·틱톡·유튜브 쇼츠에서 유행하는 챌린지는 무엇인가요?

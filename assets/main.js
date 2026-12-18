@@ -1,4 +1,5 @@
 // ---------- 쿠키 동의 배너 ----------
+// '거부'를 선택하면 다음 페이지부터 맞춤형이 아닌 광고만 요청합니다(각 페이지 <head>의 설정 스크립트가 이 값을 읽음).
 (function () {
   var KEY = "cg_cookie_consent";
   var banner = document.getElementById("cookie-banner");
@@ -41,7 +42,7 @@
   }
 })();
 
-// ---------- 챌린지 목록 필터 / 정렬 ----------
+// ---------- 챌린지 목록 검색 / 필터 / 정렬 ----------
 (function () {
   var grid = document.getElementById("challenge-grid");
   if (!grid) return;
@@ -49,7 +50,23 @@
   var filterBtns = document.querySelectorAll(".filter-btn");
   var sortSelect = document.getElementById("sort-select");
   var emptyMsg = document.getElementById("filter-empty");
+  var searchInput = document.getElementById("challenge-search");
+  var searchCount = document.getElementById("search-count");
   var currentGenre = "all";
+
+  function normalize(s) {
+    return (s || "").toLowerCase().replace(/[\s'’"·.,!?()\-]/g, "");
+  }
+
+  function cardText(card) {
+    if (!card._searchText) {
+      var diff = card.querySelector(".badge");
+      card._searchText = normalize(
+        (card.getAttribute("data-search") || card.textContent) + " " + (diff ? diff.textContent : "")
+      );
+    }
+    return card._searchText;
+  }
 
   function applyFilterAndSort() {
     var cards = Array.prototype.slice.call(grid.querySelectorAll(".challenge-card"));
@@ -69,17 +86,27 @@
       grid.appendChild(card);
     });
 
-    // 필터 (장르 기준)
+    // 필터 (장르 + 검색어)
+    var words = searchInput ? searchInput.value.trim().split(/\s+/).map(normalize).filter(Boolean) : [];
     var visibleCount = 0;
     cards.forEach(function (card) {
       var genre = card.getAttribute("data-genre");
       var show = currentGenre === "all" || genre === currentGenre;
+      if (show && words.length) {
+        var text = cardText(card);
+        show = words.every(function (w) {
+          return text.indexOf(w) !== -1;
+        });
+      }
       card.style.display = show ? "" : "none";
       if (show) visibleCount++;
     });
 
     if (emptyMsg) {
       emptyMsg.hidden = visibleCount !== 0;
+    }
+    if (searchCount) {
+      searchCount.textContent = words.length || currentGenre !== "all" ? visibleCount + "개 챌린지" : "";
     }
   }
 
@@ -96,6 +123,25 @@
 
   if (sortSelect) {
     sortSelect.addEventListener("change", applyFilterAndSort);
+  }
+
+  if (searchInput) {
+    // 주소에 ?q=검색어 가 있으면 바로 검색
+    try {
+      var q = new URLSearchParams(window.location.search).get("q");
+      if (q) searchInput.value = q;
+    } catch (e) {}
+    var timer;
+    searchInput.addEventListener("input", function () {
+      clearTimeout(timer);
+      timer = setTimeout(applyFilterAndSort, 120);
+    });
+    searchInput.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        searchInput.value = "";
+        applyFilterAndSort();
+      }
+    });
   }
 
   applyFilterAndSort();
