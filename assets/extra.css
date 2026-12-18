@@ -73,3 +73,7 @@
   .rank-no { font-size: 22px; }
   .rank-title { font-size: 25px; }
 }
+
+/* 쇼츠를 뺀 상세 페이지: 인스타그램 카드만 전체 폭으로 */
+.shorts-row.social-only { grid-template-columns: 1fr; }
+.video-note { margin: 24px 0; padding: 16px 18px; border: 1px dashed var(--card-border); border-radius: var(--radius); color: var(--muted); font-size: 14px; }
