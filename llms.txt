@@ -93,3 +93,19 @@
 ### 챌린짐은 어떤 사이트인가요?
 챌린짐(CHALLENGE GYM)은 틱톡·유튜브 쇼츠·인스타 릴스에서 유행했거나 유행 중인 챌린지를 뉴스 보도와 공식 채널을 근거로 정리해, 유래·대표 영상·따라 하는 방법과 함께 소개하는 한국어 사이트입니다. 현재 45개 챌린지를 수록하고 있습니다.
 
+## 가이드·모음·순위 (2026-12-27 추가)
+- [따라 하기 가이드: 챌린지 고르기·연습·촬영](https://challenge-gym.vercel.app/guide.html)
+- [편집 원칙·정정·저작권 안내](https://challenge-gym.vercel.app/editorial.html)
+- [업데이트 내역](https://challenge-gym.vercel.app/updates.html)
+- [챌린지 순위 모아 보기](https://challenge-gym.vercel.app/rankings/)
+- [2026 상반기 챌린지 결산](https://challenge-gym.vercel.app/rankings/2026-h1.html)
+- [2026 하반기 챌린지 결산](https://challenge-gym.vercel.app/rankings/2026-h2.html)
+- [처음 하기 좋은 초급 챌린지 모음](https://challenge-gym.vercel.app/collections/easy.html)
+- [실력자용 고급 챌린지 모음](https://challenge-gym.vercel.app/collections/hard.html)
+- [혼자 찍기 좋은 챌린지 모음](https://challenge-gym.vercel.app/collections/solo.html)
+- [친구랑 함께 하는 챌린지 모음](https://challenge-gym.vercel.app/collections/friends.html)
+- [여럿이 추면 더 좋은 단체 챌린지 모음](https://challenge-gym.vercel.app/collections/group.html)
+- [가족과 함께 하기 좋은 챌린지 모음](https://challenge-gym.vercel.app/collections/family.html)
+- [2000년대 근본 안무 모음](https://challenge-gym.vercel.app/collections/2000s.html)
+- [2010년대 근본 안무·챌린지 모음](https://challenge-gym.vercel.app/collections/2010s.html)
+- [2020년대 숏폼 챌린지 모음](https://challenge-gym.vercel.app/collections/2020s.html)
