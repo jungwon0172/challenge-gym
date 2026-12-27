@@ -60,4 +60,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://challenge-gym.vercel.app/sitemap.xml
+Sitemap: https://challengegym.kr/sitemap.xml

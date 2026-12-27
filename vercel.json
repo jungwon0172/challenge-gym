@@ -34,6 +34,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "challenge-gym.vercel.app"
+        }
+      ],
+      "destination": "https://challengegym.kr/:path*",
+      "permanent": true
+    },
+    {
       "source": "/challenges/yoonjeonga-waeyossam-challenge.html",
       "destination": "/",
       "permanent": true
