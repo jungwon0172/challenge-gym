@@ -42,7 +42,7 @@
         }
       ],
       "destination": "https://challengegym.kr/:path*",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/challenges/yoonjeonga-waeyossam-challenge.html",
