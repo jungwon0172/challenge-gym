@@ -16,6 +16,12 @@
 - [2026 올해의 챌린지 결산](https://challengegym.kr/rankings/2026.html): 유튜브 2026 한국 연말 결산 기반 연간 순위
 - [전체 상세 텍스트](https://challengegym.kr/llms-full.txt): 모든 챌린지의 요약·포인트·링크
 
+## 댄스 용어 사전
+- [용어 사전 목록](https://challengegym.kr/glossary/): 챌린지·안무 설명에 자주 나오는 용어 풀이
+- [포인트 안무](https://challengegym.kr/glossary/point-choreography.html): 곡에서 가장 기억에 남도록 짠 짧은 대표 동작
+- [킬링파트](https://challengegym.kr/glossary/killing-part.html): 곡에서 가장 귀에 꽂히고 기억에 남는 구간
+- [칼군무](https://challengegym.kr/glossary/kalgunmu.html): 여럿이 각도·타이밍까지 똑같이 맞춘 군무
+
 ## 지금 유행 중인 챌린지 (2026-12-18 기준)
 - [TWS (투어스) '내 이름을 불러줘' 챌린지](https://challengegym.kr/challenges/tws-call-my-name.html): 뮤직비디오가 공개 약 3일 만에 유튜브 조회수 1,000만 회를 넘었고, 11월 3일 기준 한국 유튜브 일간 인기 뮤직비디오 7위에 올랐습니다(11월 10일 보도).
 - [IVE (아이브) 'Looks Can Kill' 챌린지](https://challengegym.kr/challenges/ive-looks-can-kill.html): 공식 SNS에 공개된 챌린지 영상의 합산 누적 조회수가 1억 회를 돌파했습니다(10월 28일 보도). 배우 이상이, 가수 이영지, 플레이브 예준 등이 저격 댄스 챌린지에 참여했습니다.
