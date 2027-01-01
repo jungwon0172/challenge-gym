@@ -21,6 +21,8 @@
 - [포인트 안무](https://challengegym.kr/glossary/point-choreography.html): 곡에서 가장 기억에 남도록 짠 짧은 대표 동작
 - [킬링파트](https://challengegym.kr/glossary/killing-part.html): 곡에서 가장 귀에 꽂히고 기억에 남는 구간
 - [칼군무](https://challengegym.kr/glossary/kalgunmu.html): 여럿이 각도·타이밍까지 똑같이 맞춘 군무
+- [대형·동선](https://challengegym.kr/glossary/formation.html): 여럿이 서는 자리의 모양과, 다음 자리로 옮겨 가는 길
+- [8카운트](https://challengegym.kr/glossary/eight-count.html): 춤을 '하나부터 여덟'까지 8박 단위로 세는 방법
 
 ## 지금 유행 중인 챌린지 (2026-12-18 기준)
 - [TWS (투어스) '내 이름을 불러줘' 챌린지](https://challengegym.kr/challenges/tws-call-my-name.html): 뮤직비디오가 공개 약 3일 만에 유튜브 조회수 1,000만 회를 넘었고, 11월 3일 기준 한국 유튜브 일간 인기 뮤직비디오 7위에 올랐습니다(11월 10일 보도).
